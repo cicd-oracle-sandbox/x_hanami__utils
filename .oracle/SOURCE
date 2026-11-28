@@ -1,0 +1,4 @@
+upstream: https://github.com/hanami/utils
+commit: c38845c3eb35ae132302f003c9a379fbfa372b61
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
